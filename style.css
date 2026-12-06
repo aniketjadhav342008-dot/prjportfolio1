@@ -223,7 +223,9 @@ footer {
     section:not(.home) {
         padding: 80px 6%;
     }
-     #about {
+    section {
+  scroll-margin-top: 90px;
+    }
+    #about {
     padding-top: 80px;
-  }
 }
